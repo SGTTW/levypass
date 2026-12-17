@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>LevyPass: Pay once for morning. Waka free all day.</title>
+    <meta
+      name="description"
+      content="LevyPass is a daily digital levy pass for Keke, Okada and Korope drivers in Lagos. Pay once in the morning, show your pass, and drive in peace."
+    />
+    <link rel="icon" href="assets/levypass_logo.png" type="image/svg+xml" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=DM+Sans:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap nav">
+        <a class="logo" href="#top" aria-label="LevyPass home"
+          ><img src="assets/levypass_logo.png" alt="LevyPass logo" /><span
+            ><b>Levy</b>Pass</span
+          ></a
+        >
+        <button id="menuBtn" aria-expanded="false" aria-controls="links">
+          Menu
+        </button>
+        <div class="links" id="links">
+          <a href="#problem">The wahala</a><a href="#how">How e dey work</a
+          ><a href="#everybody">For everybody</a><a href="#pricing">Pricing</a>
+          <a class="btn sm ghost" href="#join">Join pilot</a
+          ><a class="btn sm" href="#demo" data-tab="driver">Try the demo</a>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+      <header class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="kicker">Daily digital levy pass for Lagos</span>
+            <h1>Pay once for morning. <em>Waka free</em> all day.</h1>
+            <p class="lede">
+              One pass for Keke, Okada and Korope drivers. Collectors check am
+              in seconds. No double payment, no argument, and the road dey move
+              for everybody.
+            </p>
+            <div class="cta">
+              <a class="btn" href="#demo" data-tab="driver">Try the demo</a
+              ><a class="btn ghost" href="#join">Join the pilot</a>
+            </div>
+            <div class="areas">
+              Pilot areas inside Lagos: <span class="tag">Mushin</span
+              ><span class="tag">Agege</span><span class="tag">Okokomaiko</span
+              ><span class="tag">Adeniji</span><span>and more</span>
+            </div>
+          </div>
+          <div class="scene">
+            <div class="stamp">PAID ✓</div>
+            <div class="chip a">⚡ Checked in seconds</div>
+            <div class="pcard">
+              <div class="ptop">
+                <span>● Valid today</span><span>LevyPass</span>
+              </div>
+              <div class="pplate">LGA 412 KQ</div>
+              <div class="psub">Sample driver · Keke Napep</div>
+              <div class="pqr" id="heroQr"></div>
+              <div class="pmeta">
+                <div>Area<b>Mushin</b></div>
+                <div>Valid for<b>All collectors today</b></div>
+                <div>Proof<b>QR + plate</b></div>
+              </div>
+            </div>
+            <div class="chip b">🕐 No second payment</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="stats">
+        <div class="wrap">
+          <div><b>₦30</b><span>LevyPass fee per pass</span></div>
+          <div><b>500</b><span>riders in our first Lagos pilot</span></div>
+          <div><b>50,000</b><span>daily active vehicles we plan for</span></div>
+          <div>
+            <b>₦1.5m</b><span>possible daily fee revenue (50,000 × ₦30)</span>
+          </div>
+        </div>
+      </div>
+
+      <section id="problem">
+        <div class="wrap">
+          <div class="head">
+            <span class="kicker">The wahala on ground</span>
+            <h2>Marker is not enough proof. Paper ticket dey tear.</h2>
+            <p>
+              The problem no be the levy. The problem na how to prove say you
+              don pay. We ask drivers, collectors, commuters and private car
+              owners the same simple questions about this, so the pilot go
+              follow real experience.
+            </p>
+          </div>
+          <div class="grid g3">
+            <div class="card">
+              <div class="ic">⏰</div>
+              <h3>Time wey dey burn</h3>
+              <p>
+                Arguments over ₦100 or ₦500 hold drivers and passengers for
+                road. Morning wey suppose be money time turn argument time.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ic">💸</div>
+              <h3>Double payment</h3>
+              <p>
+                Ticket tear or chalk wipe, and the next collector no believe
+                you. You pay again and nobody fit prove who collect wetin.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ic">⚠️</div>
+              <h3>Small matter, big fight</h3>
+              <p>
+                When proof no dey, small disagreement fit become damaged
+                vehicle, injury or worse.
+              </p>
+            </div>
+          </div>
+          <p class="note" id="surveyNote" hidden>
+            <a
+              id="surveyLink"
+              class="btn sm ghost"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              >Take the 60 second survey</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="alt" id="how">
+        <div class="wrap">
+          <div class="head">
+            <span class="kicker">Three simple steps</span>
+            <h2>Pay once. Show pass. Face your work.</h2>
+          </div>
+          <div class="grid g3">
+            <div class="card">
+              <div class="num">1</div>
+              <h3>Pay once for morning</h3>
+              <p>
+                Pay on the app, WhatsApp or USSD. Your pass is linked to your
+                plate number, and you get am straight away.
+              </p>
+            </div>
+            <div class="card">
+              <div class="num">2</div>
+              <h3>Show your pass</h3>
+              <p>
+                Collector checks your QR or plate. The result is big and clear:
+                PAID or NOT PAID.
+              </p>
+            </div>
+            <div class="card">
+              <div class="num">3</div>
+              <h3>Face your work</h3>
+              <p>
+                No second payment. No argument. Your time and your cash stay
+                with you.
+              </p>
+            </div>
+          </div>
+          <div class="vs">
+            <div class="bad">
+              <h4>Without LevyPass</h4>
+              <ul>
+                <li>❌ Cash paid, no receipt</li>
+                <li>❌ Pay two or three times for the same levy</li>
+                <li>❌ Argument on the road, traffic for everybody</li>
+              </ul>
+            </div>
+            <div class="good">
+              <h4>With LevyPass</h4>
+              <ul>
+                <li>✅ One payment, one receipt</li>
+                <li>✅ Collector sees say you don pay</li>
+                <li>✅ Union gets a clear record of every payment</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="everybody">
+        <div class="wrap">
+          <div class="head">
+            <span class="kicker">Not only for drivers</span>
+            <h2>Better for everybody wey dey use Lagos road.</h2>
+            <p>
+              When a bus stops to argue over a ticket, the whole road feels am.
+              A pass that is checked in seconds helps every person behind that
+              bus.
+            </p>
+          </div>
+          <div class="grid g4">
+            <div class="card">
+              <div class="ic">🚌</div>
+              <h3>Commuters</h3>
+              <p>
+                Fewer stops mean you reach work, school or interview on time.
+                Less shouting, less stress, and less need to switch vehicle
+                midway.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ic">🚗</div>
+              <h3>Private car owners</h3>
+              <p>
+                Buses no go block the road while people dey argue. Traffic
+                behind them moves, and you waste less fuel and time.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ic">🛂</div>
+              <h3>Collectors</h3>
+              <p>
+                Check fast, see a clear result, and avoid quarrel. No need to
+                defend a chalk mark.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ic">🏛️</div>
+              <h3>Unions and parks</h3>
+              <p>
+                See every payment in one record. Settle disputes with proof, not
+                shouting.
+              </p>
+            </div>
+          </div>
+          <p style="margin-top: 22px">
+            <a class="btn ghost" href="#demo" data-tab="commuter"
+              >Estimate the time you lose</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="alt" id="pricing">
+        <div class="wrap">
+          <div class="head">
+            <span class="kicker">Clear money talk</span>
+            <h2>The levy and the LevyPass fee are two different things.</h2>
+            <p>
+              LevyPass does not change what you pay your park or union. The ₦30
+              is a small separate fee for the digital pass and receipt.
+            </p>
+          </div>
+          <div class="money">
+            <div class="mbox">
+              <small>1 · Your levy</small>
+              <div class="amt">Set by your park</div>
+              <p>
+                The money you already pay every day to your union or park. It
+                goes to them. LevyPass no touch the amount.
+              </p>
+            </div>
+            <div class="mbox fee">
+              <small>2 · LevyPass fee</small>
+              <div class="amt">₦30</div>
+              <p>
+                Pay once per day. It gives you your plate-linked pass and your
+                receipt, so nobody can ask you to pay again.
+              </p>
+            </div>
+          </div>
+          <div class="eq">
+            Example: levy ₦300 + LevyPass fee ₦30 =
+            <b>₦330 for the whole day</b>. The ₦300 is only an example, your
+            park sets the real levy.
+          </div>
+          <p class="note">
+            How LevyPass earns: ₦30 per daily pass, or a 3% park reconciliation
+            fee for unions. The pilot will show which one parks prefer.
+          </p>
+        </div>
+      </section>
+
+      <section class="demo" id="demo">
+        <div class="wrap">
+          <div class="head">
+            <span class="kicker">Working prototype</span>
+            <h2>Try am yourself.</h2>
+            <p>
+              Buy a pass as a driver, check the same plate as a collector, see
+              the union record, then estimate what stops cost a commuter.
+            </p>
+          </div>
+          <div class="shell">
+            <div class="tabs" role="tablist">
+              <button role="tab" aria-selected="true" data-tab="driver">
+                🛺 Driver
+              </button>
+              <button role="tab" aria-selected="false" data-tab="collector">
+                🛂 Collector
+              </button>
+              <button role="tab" aria-selected="false" data-tab="union">
+                📊 Union
+              </button>
+              <button role="tab" aria-selected="false" data-tab="commuter">
+                🚌 Commuter
+              </button>
+            </div>
+
+            <div class="pane on" id="pane-driver">
+              <div>
+                <h3>Buy your daily pass</h3>
+                <p class="sub">Fill your details and choose how you wan pay.</p>
+                <div class="f">
+                  <label for="dName">Your name</label
+                  ><input
+                    id="dName"
+                    type="text"
+                    value="Adewale Musa"
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="f">
+                  <label for="dPlate">Plate number</label
+                  ><input
+                    class="plate"
+                    id="dPlate"
+                    type="text"
+                    value="LGA 412 KQ"
+                    maxlength="11"
+                    autocomplete="off"
+                  />
+                </div>
+                <div class="f">
+                  <label for="dType">Vehicle</label
+                  ><select id="dType">
+                    <option>Keke Napep</option>
+                    <option>Okada</option>
+                    <option>Korope</option>
+                  </select>
+                </div>
+                <div class="f">
+                  <label for="dLevy"
+                    >Your park levy (example amounts, your park sets the real
+                    one)</label
+                  ><select id="dLevy">
+                    <option value="100">₦100</option>
+                    <option value="200">₦200</option>
+                    <option value="300" selected>₦300</option>
+                    <option value="500">₦500</option>
+                  </select>
+                </div>
+                <div class="f">
+                  <span class="lab">How you wan pay</span>
+                  <div class="chips">
+                    <label
+                      ><input type="radio" name="pm" value="App" checked /><span
+                        >📱 App</span
+                      ></label
+                    ><label
+                      ><input type="radio" name="pm" value="WhatsApp" /><span
+                        >💬 WhatsApp</span
+                      ></label
+                    ><label
+                      ><input type="radio" name="pm" value="USSD" /><span
+                        >#️⃣ USSD</span
+                      ></label
+                    >
+                  </div>
+                </div>
+                <div class="ussd" id="ussd">
+                  &gt; Dial the LevyPass USSD code<br />&gt; Enter your plate
+                  number<br />&gt; Confirm payment<br />&gt; Pass sent by SMS.
+                  No data needed.<br /><i>(USSD is planned for the pilot)</i>
+                </div>
+                <div class="sum">
+                  <div>
+                    <span>Park levy (goes to union)</span><b id="sLevy">₦300</b>
+                  </div>
+                  <div><span>LevyPass fee</span><b>₦30</b></div>
+                  <div class="t">
+                    <span>Total today</span><span id="sTotal">₦330</span>
+                  </div>
+                </div>
+                <button class="btn" id="payBtn" style="width: 100%">
+                  Pay and get my pass
+                </button>
+                <p class="note" id="payErr" role="alert"></p>
+                <p class="note">Demo only. No real money dey move.</p>
+              </div>
+              <div id="passSlot">
+                <div class="empty">
+                  <div style="font-size: 2.4rem">🎫</div>
+                  <b>No pass yet</b><br />Your pass go show here after you pay.
+                </div>
+              </div>
+            </div>
+
+            <div class="pane" id="pane-collector">
+              <div>
+                <h3>Check a vehicle</h3>
+                <p class="sub">Type the plate number, or pick a sample.</p>
+                <div class="f">
+                  <label for="cPlate">Plate number</label
+                  ><input
+                    class="plate"
+                    id="cPlate"
+                    type="text"
+                    maxlength="11"
+                    placeholder="e.g. LGA 412 KQ"
+                    autocomplete="off"
+                  />
+                </div>
+                <div class="chips" style="margin-bottom: 16px">
+                  <button class="btn ghost sm" data-fill="KTU 88 BJ">
+                    KTU 88 BJ</button
+                  ><button class="btn ghost sm" data-fill="APP 204 XY">
+                    APP 204 XY</button
+                  ><button class="btn ghost sm" data-fill="EKY 777 ZZ">
+                    EKY 777 ZZ
+                  </button>
+                </div>
+                <button class="btn" id="chkBtn" style="width: 100%">
+                  Check pass
+                </button>
+                <p class="note">
+                  Plates you buy in the Driver tab also work here. Camera plate
+                  and QR reading is planned for the pilot and is not built yet,
+                  so this demo checks by typing the plate.
+                </p>
+              </div>
+              <div id="chkOut">
+                <div class="res idle">
+                  <p>Result go show here in one glance.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pane" id="pane-union">
+              <div style="grid-column: 1/-1">
+                <h3>Union record: Mushin zone</h3>
+                <p class="sub">
+                  Every payment in one place. Levy and LevyPass fee are counted
+                  separately.
+                </p>
+                <div class="kpis" style="grid-template-columns: repeat(2, 1fr)">
+                  <div class="kpi">
+                    <b id="kPass">0</b><span>Passes today</span>
+                  </div>
+                  <div class="kpi">
+                    <b id="kLevy">₦0</b
+                    ><span>Levy collected (union money)</span>
+                  </div>
+                  <div class="kpi">
+                    <b id="kFee">₦0</b><span>LevyPass fees (₦30 each)</span>
+                  </div>
+                  <div class="kpi">
+                    <b id="kChk">0</b><span>Plates checked</span>
+                  </div>
+                </div>
+                <div class="tbl">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Time</th>
+                        <th>Driver</th>
+                        <th>Plate</th>
+                        <th>Levy</th>
+                        <th>Fee</th>
+                        <th>Via</th>
+                      </tr>
+                    </thead>
+                    <tbody id="uBody"></tbody>
+                  </table>
+                </div>
+                <p style="margin-top: 14px">
+                  <button class="btn sm" id="csvBtn">Copy record as CSV</button>
+                </p>
+              </div>
+            </div>
+
+            <div class="pane" id="pane-commuter">
+              <div>
+                <h3>How much time do stops cost you?</h3>
+                <p class="sub">
+                  Use your own numbers. This is an estimate, not a measurement.
+                </p>
+                <div class="f">
+                  <label for="mArea">Your route area</label
+                  ><select id="mArea">
+                    <option>Mushin</option>
+                    <option>Agege</option>
+                    <option>Okokomaiko</option>
+                    <option>Adeniji</option>
+                    <option>Alimosho</option>
+                    <option>Other part of Lagos</option>
+                  </select>
+                </div>
+                <div class="f">
+                  <label for="mStops"
+                    >Times your bus is stopped for levy checks, per trip</label
+                  ><select id="mStops">
+                    <option>0</option>
+                    <option>1</option>
+                    <option selected>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                  </select>
+                </div>
+                <div class="f">
+                  <label for="mMin">Minutes lost at each stop</label
+                  ><select id="mMin">
+                    <option>3</option>
+                    <option selected>5</option>
+                    <option>10</option>
+                    <option>15</option>
+                  </select>
+                </div>
+                <div class="f">
+                  <label for="mTrips">Trips per day</label
+                  ><select id="mTrips">
+                    <option>1</option>
+                    <option selected>2</option>
+                    <option>4</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <div class="res ok" id="mOut"></div>
+                <p class="note">
+                  If the pass is checked in seconds and the argument stops, most
+                  of this time comes back to you. The pilot will measure the
+                  real figure.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="test">
+        <div class="wrap">
+          <div class="head">
+            <span class="kicker">What this prototype tests</span>
+            <h2>Three things we want the pilot to prove.</h2>
+          </div>
+          <div class="grid g3">
+            <div class="card">
+              <div class="ic">🎯</div>
+              <h3>Intent</h3>
+              <p>
+                Will people take a small action, like joining the pilot list
+                with their phone number?
+              </p>
+            </div>
+            <div class="card">
+              <div class="ic">💡</div>
+              <h3>Clear value</h3>
+              <p>
+                Do they understand in 5 seconds: pay once, show pass, no second
+                payment?
+              </p>
+            </div>
+            <div class="card">
+              <div class="ic">📈</div>
+              <h3>Demand signal</h3>
+              <p>
+                If people share their route and number, they are more likely to
+                use and pay for the pass.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="alt" id="join">
+        <div class="wrap">
+          <div class="head">
+            <span class="kicker">First pilot</span>
+            <h2>Be one of the first 500 riders.</h2>
+            <p>
+              Leave your number and your area. We go message you when the Lagos
+              pilot opens.
+            </p>
+          </div>
+          <form class="form" id="joinForm" novalidate>
+            <div class="f">
+              <label for="jPh">Phone or WhatsApp number</label
+              ><input
+                id="jPh"
+                type="tel"
+                inputmode="tel"
+                placeholder="080 0000 0000"
+                autocomplete="tel"
+              />
+            </div>
+            <div class="f">
+              <label for="jArea">Your park or area</label
+              ><select id="jArea">
+                <option>Mushin</option>
+                <option>Agege</option>
+                <option>Okokomaiko</option>
+                <option>Adeniji</option>
+                <option>Alimosho</option>
+                <option>Other part of Lagos</option>
+              </select>
+            </div>
+            <div class="f">
+              <span class="lab">I am a</span>
+              <div class="chips">
+                <label
+                  ><input
+                    type="radio"
+                    name="role"
+                    value="Driver"
+                    checked
+                  /><span>Driver</span></label
+                ><label
+                  ><input type="radio" name="role" value="Collector" /><span
+                    >Collector</span
+                  ></label
+                ><label
+                  ><input type="radio" name="role" value="Commuter" /><span
+                    >Commuter</span
+                  ></label
+                ><label
+                  ><input type="radio" name="role" value="Car owner" /><span
+                    >Car owner</span
+                  ></label
+                ><label
+                  ><input type="radio" name="role" value="Union" /><span
+                    >Union</span
+                  ></label
+                >
+              </div>
+            </div>
+            <button class="btn" type="submit">Join the pilot</button>
+            <p class="note" id="jMsg" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="brand">
+          <img src="assets/levypass_logo.png" alt="LevyPass logo" /><span
+            >LevyPass</span
+          >
+        </div>
+        <div>
+          Lagos, Nigeria · For Keke, Okada and Korope operators · Built for The
+          AI Academy Nigeria Ideathon 2026
+        </div>
+        <div>Demo prototype. Not a live payment service.</div>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
