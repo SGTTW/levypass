@@ -138,10 +138,13 @@ nav {
   position: sticky;
   top: env(safe-area-inset-top, 0px);
   z-index: 40;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.55);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(6, 64, 42, 0.08);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset;
 }
+
 .nav {
   display: flex;
   align-items: center;
@@ -160,7 +163,7 @@ nav {
   display: block;
 }
 .logo span {
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: "Fraunces", Georgia, serif;
   font-weight: 700;
   font-size: 1.25rem;
   letter-spacing: -0.02em;
@@ -169,10 +172,17 @@ nav {
   opacity: 0.78;
 }
 .links {
-  display: flex;
-  align-items: center;
-  gap: 24px;
+  display: none;
+  position: absolute;
+  top: 66px;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.7);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(6, 64, 42, 0.08);
 }
+
 .links a:not(.btn) {
   color: var(--ink);
   text-decoration: none;
@@ -290,7 +300,11 @@ nav {
   display: flex;
   justify-content: center;
   padding: 26px 10px;
+  width: 100%;
+  max-width: 440px;
+  margin-inline: auto;
 }
+
 .pcard {
   position: relative;
   z-index: 1;
@@ -634,10 +648,18 @@ nav {
   gap: 8px;
 }
 .chips label {
-  margin: 0;
+  position: relative;
 }
 .chips input {
   position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
   opacity: 0;
   pointer-events: none;
 }
@@ -876,7 +898,7 @@ footer .brand img {
 }
 
 footer .brand span {
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: "Fraunces", Georgia, serif;
   font-weight: 700;
   font-size: 1.3rem;
   letter-spacing: -0.02em;
@@ -885,10 +907,190 @@ footer .brand span {
   opacity: 0.78;
 }
 
-
 @media (prefers-reduced-motion: reduce) {
   * {
     scroll-behavior: auto !important;
     transition: none !important;
   }
+}
+
+/* AFTER */
+@media (max-width: 600px) {
+  #everybody .btn.ghost {
+    width: 100%;
+  }
+  .cta {
+    flex-direction: column;
+  }
+  .cta .btn {
+    width: 100%;
+  }
+}
+
+/* ===== Custom dropdowns (replaces native select UI) ===== */
+.dd {
+  position: relative;
+}
+.dd-native {
+  display: none;
+}
+.dd-btn {
+  width: 100%;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  padding: 0 16px;
+  font: 500 1.05rem "DM Sans";
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.dd-btn::after {
+  content: "";
+  flex: none;
+  width: 18px;
+  height: 18px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b6b43' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  transition: transform 0.2s;
+}
+.dd.open .dd-btn::after {
+  transform: rotate(180deg);
+}
+.dd-btn:hover {
+  border-color: var(--g2);
+}
+.dd-btn:focus-visible,
+.dd.open .dd-btn {
+  outline: 3px solid rgba(14, 138, 86, 0.25);
+  border-color: var(--g2);
+}
+.dd-menu {
+  position: fixed;
+  z-index: 200;
+  display: none;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #fff;
+  border: 1.5px solid var(--g2);
+  border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(6, 64, 42, 0.18);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.dd.open .dd-menu {
+  display: block;
+}
+.dd-menu li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  font: 500 1rem "DM Sans";
+  color: var(--ink);
+  cursor: pointer;
+}
+.dd-menu li + li {
+  margin-top: 2px;
+}
+.dd-menu li.active {
+  background: var(--tint);
+}
+.dd-menu li[aria-selected="true"] {
+  background: var(--tint2);
+  color: var(--g);
+  font-weight: 700;
+}
+.dd-menu li[aria-selected="true"]::after {
+  content: "";
+  flex: none;
+  width: 16px;
+  height: 16px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b6b43' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+/* ===== Join pilot section layout ===== */
+#join .wrap {
+  display: grid;
+  gap: 0;
+}
+#join .form {
+  max-width: none;
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 24px 60px rgba(6, 64, 42, 0.1);
+}
+@media (min-width: 900px) {
+  #join .wrap {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 520px);
+    gap: 72px;
+    align-items: center;
+  }
+  #join .head {
+    margin-bottom: 0;
+  }
+  #join .form {
+    padding: 34px;
+    border-radius: 26px;
+  }
+}
+
+/* ===== Scroll helper button ===== */
+.scrollfab {
+  position: fixed;
+  right: calc(18px + env(safe-area-inset-right, 0px));
+  bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+  z-index: 90;
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--g);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(6, 64, 42, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px) scale(0.9);
+  transition:
+    opacity 0.25s,
+    transform 0.25s,
+    visibility 0.25s,
+    background 0.15s;
+}
+.scrollfab.show {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.scrollfab:hover {
+  background: var(--gd);
+}
+.scrollfab:focus-visible {
+  outline: 3px solid var(--g2);
+  outline-offset: 3px;
+}
+.scrollfab svg {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s;
+}
+.scrollfab.up svg {
+  transform: rotate(180deg);
 }
